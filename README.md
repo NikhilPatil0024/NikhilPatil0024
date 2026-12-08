@@ -21,4 +21,4 @@ BSc graduate, persuing MCA, building a career in data science.
 English, Hindi, Marathi
 
 ## Contact
-[LinkedIn](LINKEDIN_URL) | [Email](mailto:YOUR_EMAIL)
+[LinkedIn](https://www.linkedin.com/in/nikhilpatil0024/).
