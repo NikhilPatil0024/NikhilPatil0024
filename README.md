@@ -1,22 +1,23 @@
-# Hi, I'm Nikhil Patil 👋
+# Hi, I'm Nikhil Patil
 
-Breaking into cybersecurity | From concepts to exploitation
----
-Currently working toward my eJPT certification while sharpening skills on TryHackMe and HackTheBox.
+BSc graduate from Gyanveer University, Sagar, building a career in data science.
 
----
+## Skills
+- **Python:** NumPy, Pandas, Matplotlib, Seaborn
+- **SQL:** filtering, aggregations, GROUP BY, INNER and LEFT joins
+- **Statistics:** descriptive statistics, probability distributions, correlation, regression
 
-## 🔧 Skills
-`Linux` `Python` `Bash` `Networking` `Metasploit` `Nmap` `Burp Suite` `Wireshark`
+## Projects
+| Project | What it covers | Tools |
+|---|---|---|
+| [Zomato Restaurant Data Analysis](REPO_LINK) | Exploratory data analysis of restaurant data | Python, Pandas, NumPy, Matplotlib, Seaborn |
+| [Olist E-Commerce Analysis](REPO_LINK) | Querying e-commerce data with joins and aggregations | SQL |
 
-## 📚 Currently Learning
-- TryHackMe — Pre Security & Cyber Security 101
-- Web Application Security (OWASP Top 10)
-- Hands-on labs and CTFs
+## Certification
+- Complete Data Science, Machine Learning, DL, NLP Bootcamp (Krish Naik, Udemy)
 
+## Languages
+English, Hindi, Marathi
 
----
-
-📫 **LinkedIn:**
-https://www.linkedin.com/in/nikhilpatil0024/
-
+## Contact
+[LinkedIn](LINKEDIN_URL) | [Email](mailto:YOUR_EMAIL)
