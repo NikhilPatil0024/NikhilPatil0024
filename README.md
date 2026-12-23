@@ -12,7 +12,7 @@ BSc graduate, persuing MCA, building a career in data science.
 | Project | What it covers | Tools |
 |---|---|---|
 | [Zomato Restaurant Data Analysis](https://github.com/NikhilPatil0024/Zomato-Restaurant-Data) | Exploratory data analysis of restaurant data | Python, Pandas, NumPy, Matplotlib, Seaborn |
-| [Job Market – Data Cleaning & Analysis | Python](https://github.com/NikhilPatil0024/Job-Market-Data-Cleaning-Analysis-Python)
+| [Job Market – Data Cleaning & Analysis | Python](https://github.com/NikhilPatil0024/Job-Market-Data-Cleaning-Analysis-Python) | Exploratory data analysis of restaurant data | Python, Pandas, NumPy, Matplotlib, Seaborn |
 
 ## Certification
 - Python Programming — CodeWithHarry
